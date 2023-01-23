@@ -2,6 +2,8 @@
 
 First make sure you have integrated Extended Bogeys if you haven't already you can find instructions <a href="https://github.com/Rabbitminers/Extended-Bogeys/wiki/Depending-On-Extended-Bogeys">Here</a> aswell as Create and its requirements which you can find instructions for <a href="https://github.com/Creators-of-Create/Create/wiki/Depending-on-Create">Here</a>
 
+You will also likely want to look into <a href="https://github.com/Rabbitminers/Extended-Bogeys/wiki/Registering-Partial-Models">Registering Partial Models</a> aswell as <a href="https://github.com/Rabbitminers/Extended-Bogeys/wiki/Using-.obj-(Wavefront)-models">Using .obj (wavefront) Models</a>
+
 ## Demos / Examples
 An example custom bogeys added in the base mod can be found <a>Here</a> giving a basic overview of how custom Styles are added as well as this Java Docs are provided within the interface explaining their functionality 
 
