@@ -65,4 +65,49 @@ TODO
 
 #### In A GUI
 
-TODO
+This is displayed when the selection graphical user interface (GUI) is opened by the player in-game, and is rendered differently to the in world and in contraption rendering and thus requires its own method although is largely the same as rendering in world.
+
+Rendering in a GUI is handled by the methods `renderLargeInGuiOverlay` for the large version of your style, `renderSmallInGuiOverlay`, for the small version of your style or `renderInGuiOverlay` if you have any common rendering to be done (note - make sure to call the super method when doing this so that size specific rendering is also called)
+
+Here is a demo using our previous example class:
+
+``` java
+public class ExampleBogeyStyle implements IBogeyStyle {
+    @Override
+    public List<GuiGameElement.GuiRenderBuilder> renderInGuiOverlay(boolean isLarge) {
+        // Capture size specific models and then append a new model to them
+        List<GuiGameElement.GuiRenderBuilder> partialModels = IBogeyStyle.super.renderInGuiOverlay(isLarge); 
+        partialModels.add(GuiGameElement.of(AllBlockPartials.BLAZE_BURNER_FLAME).atLocal(1, 1, 1))
+        // Return the new list of models with our snazzy new flames attached
+        return partialModels;
+    }
+
+    @Override
+    public List<GuiGameElement.GuiRenderBuilder> renderLargeInGuiOverlay() {
+        // Load partial models as GameElements and manipulate their location
+        // Note - if you prefer this can also be inlined 
+        GuiGameElement.GuiRenderBuilder
+                frame = GuiGameElement.of(AllBlockPartials.BOGEY_FRAME),
+                front_wheel = GuiGameElement.of(AllBlockPartials.LARGE_BOGEY_WHEELS).atLocal(-1, 0, 0),
+                back_wheel = GuiGameElement.of(AllBlockPartials.LARGE_BOGEY_WHEELS).atLocal(1, 0, 0);
+        // Return these values as an ArrayList
+        return new ArrayList<>(Arrays.asList(frame, front_wheel, back_wheel));
+    }
+
+    @Override
+    public List<GuiGameElement.GuiRenderBuilder> renderSmallInGuiOverlay() {
+        // Load partial models as GameElements and manipulate their location
+        // Note - if you prefer this can also be inlined 
+        GuiGameElement.GuiRenderBuilder
+                frame = GuiGameElement.of(AllBlockPartials.BOGEY_FRAME),
+                front_wheel = GuiGameElement.of(AllBlockPartials.SMALL_BOGEY_WHEELS).atLocal(-1, 0, 0),
+                back_wheel = GuiGameElement.of(AllBlockPartials.SMALL_BOGEY_WHEELS).atLocal(1, 0, 0);
+        // Return these values as an ArrayList
+        return new ArrayList<>(Arrays.asList(frame, front_wheel, back_wheel));
+    }
+    
+    /* your code goes here */
+}
+```
+
+This returns a list of `GuiRenderBuilder`s of PartialModels that are then handled by Extended Bogeys, these can be positioned and rotated relative to the model using the `GuiRenderBuilder#atLocal(x, y, z)` method and `GuiRenderBuilder#rotate(x, y, z)`, please note that `GuiRenderBuilder#at` positions the model on the screen not locally and such shouldn't be used as this is handled by Extended Bogeys
