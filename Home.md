@@ -4,16 +4,16 @@ Welcome to the Extended-Bogeys wiki! This documentation is aimed at developers l
 ### For Developers
 - <a href="https://github.com/Rabbitminers/Extended-Bogeys/wiki/Depending-On-Extended-Bogeys">Depending On Extended Bogeys</a>
 - <a href="https://github.com/Rabbitminers/Extended-Bogeys/wiki/Creating-Your-Own-Bogey-Style">Creating Your Own Bogey Style</a>
-- <a href="">Registering Bogey Styles</a>
-- <a href="">Registering Partial Models</a>
+- <a href="">Registering Bogey Styles</a> TODO
+- <a href="">Registering Partial Models</a> TODO
 - <a href="https://github.com/Rabbitminers/Extended-Bogeys/wiki/Using-.obj-(Wavefront)-models">Using .obj (wavefront) models</a>
-- <a href="">Tips For Creating Custom Bogeys</a>
+- <a href="">Tips For Creating Custom Bogeys</a> TODO
 
 ### For Translators
 - <a href="https://github.com/Rabbitminers/Extended-Bogeys/wiki/Creating-Localisations">Creating Localisations</a>
 - <a href="https://github.com/Rabbitminers/Extended-Bogeys/wiki/Submitting-Localisations">Submitting Localisations</a>
 
 ### For Users
-- <a href="">Common Questions</a>
-- <a href="">Installation</a>
-- <a href="">Known Bugs/Issues</a>
+- <a href="">Common Questions</a> TODO 
+- <a href="">Installation</a> TODO
+- <a href="">Known Bugs/Issues</a> TODO
