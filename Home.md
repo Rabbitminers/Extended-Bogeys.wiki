@@ -4,8 +4,8 @@ Welcome to the Extended-Bogeys wiki! This documentation is aimed at developers l
 ### For Developers
 - <a href="https://github.com/Rabbitminers/Extended-Bogeys/wiki/Depending-On-Extended-Bogeys">Depending On Extended Bogeys</a>
 - <a href="https://github.com/Rabbitminers/Extended-Bogeys/wiki/Creating-Your-Own-Bogey-Style">Creating Your Own Bogey Style</a>
-- <a href="">Registering Bogey Styles</a> TODO
-- <a href="">Registering Partial Models</a> TODO
+- <a href="https://github.com/Rabbitminers/Extended-Bogeys/wiki/Registering-Custom-Bogey-Styles">Registering Bogey Styles</a>
+- <a href="https://github.com/Rabbitminers/Extended-Bogeys/wiki/Registering-Partial-Models">Registering Partial Models</a> 
 - <a href="https://github.com/Rabbitminers/Extended-Bogeys/wiki/Using-.obj-(Wavefront)-models">Using .obj (wavefront) models</a>
 - <a href="">Tips For Creating Custom Bogeys</a> TODO
 
