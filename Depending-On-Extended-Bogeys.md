@@ -6,7 +6,7 @@ To easily integrate Extended Bogeys into a new project you can use our template 
 
 #### Implementation
 
-Extended bogeys ~~is~~ will be hosted on Curse Maven to integrate it into your project first you will need to declare the Curse Maven repository in `build.gradle` like so:
+Extended bogeys ~~is~~ will will be hosted on Curse Maven to integrate it into your project. First you will need to declare the Curse Maven repository in `build.gradle` like so:
 ``` gradle
 // /build.gradle
 repositories {
