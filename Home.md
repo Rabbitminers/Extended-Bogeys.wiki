@@ -2,7 +2,7 @@ Welcome to the Extended-Bogeys wiki! This documentation is aimed at developers l
 
 
 ### For Developers
-- Depending On Extended Bogeys
+- <a href="https://github.com/Rabbitminers/Extended-Bogeys/wiki/Depending-On-Extended-Bogeys">Depending On Extended Bogeys</a>
 - Creating Your Own Bogey Style
 - Registering Bogey Styles
 - Tips For Creating Custom Bogeys
