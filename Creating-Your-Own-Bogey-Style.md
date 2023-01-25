@@ -59,9 +59,74 @@ public class ExampleBogeyStyle implements IBogeyStyle {
 ## Rendering
 #### In World
 
-TODO
+This is displayed when a Bogey is placed in-game but is not assembled within a contraption.
+
+Rendering in world is handled by the methods `renderLargeInWorld` for the large version of your style, `renderSmallInWorld`, for the small version of your style or `renderInWorld` if you have any common rendering to be done (note - make sure to call the super method when doing this so that size specific rendering is also called)
+
+Here is a demo using our previous example class:
+
+``` java
+public class ExampleBogeyStyle implements IBogeyStyle {
+
+}
+```
 
 #### In A Contraption
+
+This is called used when rendering as part of a contraption both for linked and and unlinked bogeys
+
+Partial Models can be loaded as `ModelData`, this should be done in `IBogeyStyle#registerSmallBogeyModelData` and `IBogeyStyle#registerLargeBogeyModelData` respectively, which are called on initialisation of a new `BogeyInstance`. Make sure to supply all registered data to `getAllCustomModelComponents()` as this is used by Extended Bogeys to handle lighting, animation and transformations. Here is an example to load a frame and two sets of wheels.
+
+``` java
+public class ExampleBogeyStyle implements IBogeyStyle {
+    private ModelData threeWheelBogeyRod;
+    private ModelData frame;
+    private ModelData[] wheels;
+
+    @Override
+    public List<ModelData> getAllCustomModelComponents() {
+        List<ModelData> modelData = new ArrayList<>();
+        modelData.add(frame);
+        // Because our wheels are created as an array we can use addAll() to supply them both
+        modelData.addAll(Arrays.asList(wheels));
+        return modelData;
+    }
+
+    @Override
+    public void registerLargeBogeyModelData(MaterialManager materialManager) {
+        // Load the frame model
+        frame = materialManager.defaultSolid().material(Materials.TRANSFORMED)
+                .getModel(AllBlockPartials.BOGEY_FRAME)
+                .createInstance();
+        
+        // Create an array of model data with the number of wheels we want
+        wheels = new ModelData[2];
+        
+        // Fill the array with Large Wheels
+        materialManager.defaultSolid()
+                .material(Materials.TRANSFORMED)
+                .getModel(AllBlockPartials.LARGE_BOGEY_WHEELS)
+                .createInstances(wheels);
+    }
+
+    @Override
+    public void registerSmallBogeyModelData(MaterialManager materialManager) {
+        // Load the frame model
+        frame = materialManager.defaultSolid().material(Materials.TRANSFORMED)
+                .getModel(AllBlockPartials.BOGEY_FRAME)
+                .createInstance();
+        
+        // Create an array of model data with the number of wheels we want
+        wheels = new ModelData[2];
+
+        // Fill the array with Small Wheels
+        materialManager.defaultSolid()
+                .material(Materials.TRANSFORMED)
+                .getModel(AllBlockPartials.SMALL_BOGEY_WHEELS)
+                .createInstances(wheels);
+    }
+}
+```
 
 TODO
 
