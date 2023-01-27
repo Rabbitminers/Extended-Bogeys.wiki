@@ -59,7 +59,7 @@ public class ExampleBogeyStyle implements IBogeyStyle {
 ## Rendering
 #### In World
 
-This is displayed when a Bogey is placed in-game but is not assembled within a contraption.
+This is displayed when a Bogey is placed in-game but is not assembled within a contraption except for if the bogey is un-linked in which case in-world rendering will be used.
 
 Rendering in world is handled by the methods `renderLargeInWorld` for the large version of your style, `renderSmallInWorld`, for the small version of your style or `renderInWorld` if you have any common rendering to be done (note - make sure to call the super method when doing this so that size specific rendering is also called)
 
