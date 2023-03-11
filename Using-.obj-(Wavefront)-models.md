@@ -32,7 +32,7 @@ This will load the specified model its `.mtl` and texture file, you can now use 
 
 ``` mtl
 newmtl mesh_name
-map_Kd yourTexture.png
+map_Kd #texture_id
 ```
 
 Change the value of the map_Kd to one of the textures you have loaded e.g `#frame` in our example (note - the `#` is required). And there you go youre model should now be able to be imported as a Partial in-game as detailed in This page.
