@@ -29,16 +29,6 @@ As stated above any part of the model with it's own motion should be separated i
 
 This (and all other models) should be exported as an obj model, in blockbench go to `File > Export > Export OBJ Model` to export in this format
 
-When exporting models with a rotation there is an extra step to do beforehand take this rod for example. We seen in the following screenshot that it's pivot point is at the end of the rod itself.
-
-![image](https://github.com/Rabbitminers/Extended-Bogeys/assets/79579164/6b003a4a-2dc9-4376-8b27-6f35e91da83c)
-
-Currently if it was to be exported as an obj model it's actual pivot point would be the origin so the model would be rotated incorrectly in game. To fix this we need to move the model such that the axis it rotates around is centred on 0
-
-![image](https://github.com/Rabbitminers/Extended-Bogeys/assets/79579164/10f4ff4b-1787-4b91-86cd-0e785e7de685)
-
-As you can see in the image above since this rod rotates around the x axis it has been centred along this axis so it can be rotated correctly in game.
-
 This process needs to be repeated for each sub model in the bogey once all of these have been separately exported you can continue onto the next (and final) step.
 
 ## 3. Cleaning The Models
