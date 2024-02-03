@@ -10,7 +10,7 @@ The following is the steps to prepare a bogey to be added to the game following 
 
 ## 1. Aligning The Model
 
-When a bogey is placed it has a wheel rotation of 0. Ideally we'd be able to apply this as the base rotation to the models so bogeys should start "upgright" like so such that the counterweight is against the ground.
+When a bogey is placed it has a wheel rotation of 0. Ideally we'd be able to apply this as the base rotation to the models so bogeys should start "upright" like so such that the counterweight is against the ground.
 
 <p align="center">
    <img width=400 src="https://github.com/Rabbitminers/Extended-Bogeys/assets/79579164/fe52ae73-5382-4856-a1ad-f9289201f3c6"/>
